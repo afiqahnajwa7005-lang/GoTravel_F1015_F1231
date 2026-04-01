@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Go Travel | Gallery</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        /* Tukar tema warna kepada Biru */
+        .custom-theme {
+            background-color: #b15b0a !important;
+        }
+
+        .navbar {
+            padding-top: 0.5rem;
+            padding-bottom: 0.5rem;
+        }
+
+        /* Footer Biru Fixed */
+        footer {
+            background-color: #b15b0a !important;
+            color: white;
+        }
+
+        body {
+            padding-bottom: 100px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="custom-theme shadow-sm">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container-fluid px-5">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <span style="font-size: 1.5rem; color: white; margin-left: 10px;">GoTravel</span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="nav" style="font-size: 1.1rem">
+                    <ul class="navbar-nav ms-auto d-flex gap-3">
+                        <ul class="nav nav-underline">
+                            <li class="nav-item">
+                                <a class="nav-link " href="home.html" style="color: aliceblue;">Home</a>
+                            </li>
+                            <li class="nav-item ">
+                                <a class="nav-link active " href="gallery.html" style="color: aliceblue;">Gallery</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="booking.html" style="color: aliceblue;">Booking</a>
+                            </li>
+                        </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mt-5">
+        <section class="text-center mb-5">
+            <h3>Explore Destinations</h3>
+        </section>
+
+        <!-- Carousel Banner -->
+        <div id="travelCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <img src="images/makkah.jpg" class="d-block w-75 mx-auto" alt="Makkah">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Makkah</h5>
+                        <button type="button" class="btn btn-secondary" data-bs-toggle="tooltip" data-bs-placement="top"
+                            data-bs-custom-class="custom-tooltip"
+                            data-bs-title="Can perform Hajj and Umrah.">
+                            Explore
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <img src="images/Japan.png" class="d-block w-75 mx-auto" alt="Japan">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Japan</h5>
+                        <button type="button" class="btn btn-secondary" data-bs-toggle="tooltip" data-bs-placement="top"
+                            data-bs-custom-class="custom-tooltip"
+                            data-bs-title="Lots of beautiful scenery.">
+                            Explore
+                        </button>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="images/Thailand.jpg" class="d-block w-75 mx-auto" alt="Japan">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Thailand</h5>
+                        <button type="button" class="btn btn-secondary" data-bs-toggle="tooltip" data-bs-placement="top"
+                            data-bs-custom-class="custom-tooltip"
+                            data-bs-title="Lots of good food.">
+                            Explore
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#travelCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+
+                <!-- Indicators -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="2"></button>
+                </div>
+            </div>
+            </button>
+            <!-- Indicators -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#travelCarousel" data-bs-slide-to="2"></button>
+            </div>
+        </div>
+
+
+
+        <footer class="fixed-bottom text-center py-3">
+            <div class="container">
+                <p class="mb-0"> &copy; 2026 GoTravel Team | JTMK PSP
+                </p>
+            </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+        <script>
+            const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+            const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+        </script>
+</body>
+
+</html>
